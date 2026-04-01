@@ -1,0 +1,55 @@
+skill: pdfs
+root: /home/oai/skills/pdfs
+
+FILE LICENSE.txt | size=1418 | sha256=8813425a1a5e8b7e85ab614e67ccdba9887dd24eddd5c23ec7a65774fd9512e6
+FILE SKILL.md | size=15840 | sha256=41eaf69fc715a8cf1067b452338c33e26c648c077667c8a0d69d7d062fd6689c
+DIR  examples/
+FILE examples/smoke_test.md | size=2402 | sha256=e18f5903d8b2a91a8526085c5387a722859885d6ee79b7eefe28b789e725916a
+DIR  js/
+FILE js/extract_form_fields.mjs | size=1166 | sha256=cbcf25adcd2383820c1fc82dd2f7e26fd2956c3598964a42063731d8be25f1f2
+FILE js/extract_text_pdfjs.mjs | size=1374 | sha256=0e2fa9e6092b8519c810d5ac93dcc123bdca57c26fe8485fe374943d371e5658
+FILE js/fill_form.mjs | size=2685 | sha256=efbba7b728bbaeb25e42ae8d3ef97be59165ba23c13b6f968ac4154fa416da25
+FILE js/install_deps.sh | size=326 | sha256=8b103c04a378ad392e8cc4270bfc35c84a78256c33a9342a0a6feac03eefada5
+FILE js/package-lock.json | size=11458 | sha256=5df0daa8d9bc85e2fb34415656c91c2c8c1eb51c42b82b7690292fff8b56ee0c
+FILE js/package.json | size=145 | sha256=224a9bbb284b07ae3942fc169aefc8b7e1def264d5ae3cc98718eadb868dcbf5
+DIR  scripts/
+FILE scripts/batch_pdf.py | size=4848 | sha256=5aa4ed36d8094128ad81754650474d5227ca815463ed9bd407ae4a792ef7e30f
+FILE scripts/box_picker_html.py | size=7972 | sha256=e431b93d97fae2fe7722ae6e7a08977a10348063a612f3a731d0aab7930267ed
+FILE scripts/compare_renders.py | size=5276 | sha256=f631885321c009cd82ef3d7e4c47627f8fc560a344ebaf125afc258a4f51f9a2
+FILE scripts/create_montage.py | size=3482 | sha256=3aee5745a70c8683e7308d292314956980e2371254ffa4f227ce2f2934a541e6
+FILE scripts/edit_smoketest.py | size=2061 | sha256=c66243fe347b7f230a65887b8ff606563e2006f8814240aa2112c5acc08e3d15
+FILE scripts/forms_smoketest.py | size=2992 | sha256=67f26a98ab73f0ae9611b8eab9d70a8ef9d9f7fbf205f96609ce425f95adf105
+FILE scripts/html_to_pdf.py | size=2156 | sha256=5eea68ec8d9bf972588cb3f5490ccba238b8f9757b266e3aad7d8af0a8faa99c
+FILE scripts/latex_to_pdf.py | size=3134 | sha256=0031fa6081e0961f4835afde5cb6db2bb626f1a46224ad048d278d12bda02cc6
+FILE scripts/lo_convert_to_pdf.py | size=2441 | sha256=6a33d8a378e132b969a9ab9a6bb7e6803c5f6db04efafe2b8465224b2ecdd3a5
+FILE scripts/make_watermark_pdf.py | size=2262 | sha256=30be39ee3cfa95b657348b1af33001e8fa7adfcaa888ca940ad1bdc76253cb1f
+FILE scripts/md_to_pdf.py | size=1805 | sha256=aa0f8dc40d5d22de7d84efe2c8a4035d8c240a0c33c4be5fee828319ec15cc9e
+FILE scripts/ocr_pdf.py | size=6558 | sha256=9d7a3ed5bd6c51e4578e8086cdfedf4a6df7e6413da6401238fd0e5ba8849288
+FILE scripts/pdf_edit.py | size=19814 | sha256=9902f5560cda352b248eefc6e204af215b05c5f565ef74de288bd2896dad9978
+FILE scripts/pdf_extract.py | size=22698 | sha256=5dfcfca4b8291886330c421f4448cc604e84481f0149469ece06e5e17956a748
+FILE scripts/pdf_inspect.py | size=5954 | sha256=4ff28c6dece31b5de5acc13e8ee2d8685100dbe76f23d59d0b3c28a5eda6a6c3
+FILE scripts/pdf_preflight.py | size=6441 | sha256=111c6e31eb416d9ceb200ab3a4c1d376e8a03c2a6096927b668513ac1f020af4
+FILE scripts/pdf_redact.py | size=11746 | sha256=51b82319ae6f3b9577e0fa53c7a4d5f743827a7c2da8f0233d30f0e9a2ab20a0
+FILE scripts/place_text_by_boxes.py | size=11064 | sha256=af8b3cd650821f71baaa3231060a5f866d8796ef16c654e3a9bd887e3a283778
+FILE scripts/redact_smoketest.py | size=3034 | sha256=2484998da3ae5a3052d8db67c8eca47049eca2e1cb6629546bbcca9eda740b84
+FILE scripts/render_pdf.py | size=5758 | sha256=bdde6ccf7918457d0b7469a476e4560b9f8d68e2abb71829f2bd9418d81b9044
+FILE scripts/renderer_parity.py | size=4526 | sha256=bdaf0d30e349847598dcb0ac265876c3c94f5d6cc75ad716da74c487a835b034
+DIR  tasks/
+FILE tasks/batch.md | size=899 | sha256=4fa151bd9735fff216fec02993fb7a24af5b8eb25ec30bba03eacbff893d62ff
+FILE tasks/compare.md | size=962 | sha256=26dd57b225a71f2aa7424a6666b449482db35a5ad31f11c4b7c6d0c0ea59b495
+FILE tasks/convert.md | size=1468 | sha256=7264cfcfcdc31b6a417544b10e4c6807d1c9e6e6398f3c26b59dae54eafab01e
+FILE tasks/coords.md | size=1274 | sha256=1200ebc8735f381aa40ff5b5c5227eec123d81568ff4e1f733752fad56bef035
+FILE tasks/create.md | size=3120 | sha256=4924fdf93f3618dd133776deafca06bf2a46f09587d6705416d0eb6b3a5c2cf7
+FILE tasks/edit.md | size=3229 | sha256=8f2aeca00285d23db017480aa4102b10cfb4b7b8592c8d10d1ea5accb0392de9
+FILE tasks/extract.md | size=3656 | sha256=5ff03e9ab46f9e1d69b076c0e82090fc182b2670a65e33a05eb5848825d9c147
+FILE tasks/forms_annotations.md | size=3319 | sha256=9118db16a1d310fe1a98464670bf038d4347ce37235846be2493c327ee394240
+FILE tasks/forms_debugging.md | size=1689 | sha256=e81dc56fcd3c9b2ff1efb7b82aaa57040569a1be6de0a591c79b6785bedba87c
+FILE tasks/forms_nonfillable.md | size=2597 | sha256=7533ce8ca2325e4c606b396615945294e1e7442c37a769fdab4050c9fc47ec96
+FILE tasks/js_tools.md | size=1374 | sha256=468c9d54e5575565afb8d5ef60c2587ed93ae8aec35c36c9ceae5e39ae357f40
+FILE tasks/ocr.md | size=1083 | sha256=3e70231260c6a1557ca837dc3edc36d747657d6d9d285f0133e85fd1e043fcbc
+FILE tasks/parity.md | size=575 | sha256=5cfc89017bc1c183b05358e51807e0e1c8a35df17a8d2396a27e1db3f347ad7d
+FILE tasks/preflight.md | size=762 | sha256=743e5cb4a3291c612131184222445ecbac78a58da4575c4b5f0c7a226f344660
+FILE tasks/read_review.md | size=1813 | sha256=8e442acf4acdcd09f13163d5110fdeb9ef716e6fe7a06d2fb0958e7dd1b9d8f1
+FILE tasks/redact.md | size=1381 | sha256=d625fde8dfba561e6357d8fd43ed96bb77639074e97621d1008c0ce4e46466af
+DIR  troubleshooting/
+FILE troubleshooting/common.md | size=2053 | sha256=373e5e0c2f0d17e0663471e5c60268ab8b3860ac9fd2d8017cb49e9c0cdfa702

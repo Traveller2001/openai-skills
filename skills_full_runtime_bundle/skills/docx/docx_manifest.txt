@@ -1,0 +1,77 @@
+skill: docx
+root: /home/oai/skills/docx
+
+FILE LICENSE.txt | size=1418 | sha256=8813425a1a5e8b7e85ab614e67ccdba9887dd24eddd5c23ec7a65774fd9512e6
+FILE SKILL.md | size=25033 | sha256=8828badcea92ad6ee98ab6f958952aa86502a1eb07daaf15a693876d3fd4335f
+DIR  examples/
+FILE examples/end_to_end_smoke_test.md | size=930 | sha256=f22a157a989b179c0837ee125e224989d53f6d69430ab27fd47bc52a2bb7ddd8
+DIR  ooxml/
+FILE ooxml/comments.md | size=1879 | sha256=92b0eb16648d904794849bdafe1839c92546183b07086e0152569ee3189f8581
+FILE ooxml/hyperlinks_and_fields.md | size=2505 | sha256=470b6c722d12f614fdd8bd9da66aa9983a3f5c4494c76b5def6ebec668327af6
+FILE ooxml/rels_and_content_types.md | size=1381 | sha256=0ced7d74f478f6b0ce22648c0f3191b89e863c86af3347288872bb2444e1e365
+FILE ooxml/tracked_changes.md | size=1653 | sha256=ce323acd138ed056b3a3fcee8825db14737fc881a4a10af1f74fead0e4e2d77c
+FILE render_docx.py | size=13428 | sha256=22f238fc53e88ae8ce3ad6f05504739c9764d8fbb462e353cc76a2731a4e71ad
+DIR  scripts/
+FILE scripts/a11y_audit.py | size=12685 | sha256=8544309392186fdf4264ebe53624c98cecd45f063c728e3eb8fa182d1eb52336
+FILE scripts/accept_tracked_changes.py | size=5516 | sha256=3425dea94125c617108cccb5186bf2ea1493ba4c054fbdc5e16154093cb1464a
+FILE scripts/add_tracked_replacements.py | size=5811 | sha256=3d738acd2db11b899f6b9f31fef09c0f4c7fbf1268300cf798b5cf8c804ddf20
+FILE scripts/apply_template_styles.py | size=3944 | sha256=6cf80e2a9a6687ec94076a5c9e6d934031bea229a641317948439590f7c00604
+FILE scripts/captions_and_crossrefs.py | size=9643 | sha256=80aa60b1b122530ec458c24d9fb18f757adfb10bb21f202ae0e4c45e8131dc14
+FILE scripts/comments_add.py | size=8606 | sha256=47e89e4662dfa33456f49e529201a453f44b99106cec13150fb08a0083f0b4b0
+FILE scripts/comments_apply_patch.py | size=4796 | sha256=b54158604d9e22aca76a56cc0dc9907f2f1db15108aac1420e82fc6c142a81f1
+FILE scripts/comments_extract.py | size=5364 | sha256=eddeaaf3892e7bcc68e7f5f0473ae6a3031b6802a51f88e1290bb37cbb2a0b60
+FILE scripts/comments_strip.py | size=4856 | sha256=ebfb3b200d687bbcc3c9dfec02af2d71fec212a8aa2cafe7d002ebc14846ead2
+FILE scripts/content_controls.py | size=11287 | sha256=2d198cff5e098871457fb71ff60852c8c93e57369432a83cfa98d12666ce103d
+FILE scripts/docx_ooxml_patch.py | size=21807 | sha256=fafababd7a2f69321b25a29b7cc34eceac8e39260b1c698c9cb92f0a419f8bf2
+FILE scripts/docx_table_to_csv.py | size=2104 | sha256=47e717e8a3c9c91a722824cb601f5cd366dd83ec76fc5a352cfc40bba032bfe2
+FILE scripts/fields_materialize.py | size=10482 | sha256=9b4b9beefcde79d491799af850802d695c76b81374b39af1792e1fa493b5001a
+FILE scripts/fields_report.py | size=5681 | sha256=16af766fbeefb4224c143744797848d4974ec31648d64ec8fb5f8effae89dcf1
+FILE scripts/flatten_ref_fields.py | size=4718 | sha256=a4b9ae631a7715e21ea0cfb6ffd8ea154daf82b5d146249a4ee722962ca30981
+FILE scripts/footnotes_report.py | size=2807 | sha256=a719526394bd3b4145fef3e6458f17baba6c22315b11d261178ee99043bc4135
+FILE scripts/heading_audit.py | size=3213 | sha256=d299e6d3b644b20252f99de2fd381f1e6337b42665c40416254992c6c42d5d6f
+FILE scripts/images_audit.py | size=5818 | sha256=480ea02cd297de18481013a8acc25ed8644059183583acee8400f5712b647eb2
+FILE scripts/insert_note.py | size=8976 | sha256=a5537819284cca9db71d98b84f517dd2bd183eaf65542aa218f06c8f8be5d846
+FILE scripts/insert_ref_fields.py | size=7113 | sha256=cc5f18dda6e21052c956a60a2ff93d6d93d662642f6c50a3c76f337e50a1b3d8
+FILE scripts/insert_toc.py | size=5090 | sha256=9c81be8a5fea31776bb7d4cff11c76109b476d0ecd979ed8f0a11832ca250064
+FILE scripts/internal_nav.py | size=11877 | sha256=27f2c8af27b8f8438dbe5e32e270c5d504e2dea3cbb18760f7d493c15172ea92
+FILE scripts/make_fixtures.py | size=8580 | sha256=b9252956177528d7635bda39a4ee284b549db9837cbb3029612291c2360a419f
+FILE scripts/merge_docx_append.py | size=3842 | sha256=f0a9a2df6e2d4c8658336280953ab314524fa719cc58d8e0a917d3c6e8f84ccf
+FILE scripts/privacy_scrub.py | size=5675 | sha256=3fe272d94eb1cfc3eb9b320e1f353cab67717310a2c2f1dde0dfb84580703013
+FILE scripts/redact_docx.py | size=9536 | sha256=42ac5fdbeb0f8d85f5bc69bb3df4e3debc93347b97461a70353f2475429ec68f
+FILE scripts/render_and_diff.py | size=4806 | sha256=5d81154584a0e49b17ecb2e40b1abbdd95576aefefeb70cab7fe9d1e771666a0
+FILE scripts/section_audit.py | size=2693 | sha256=f97983f619275c4046470a1546423829637c097a9e5c1e4c47ef94234e4d651e
+FILE scripts/set_protection.py | size=4932 | sha256=2f759969aed0d8392a7cdfa0a8e177b92224633f680f65d959b6e70c8d7acad6
+FILE scripts/style_lint.py | size=5155 | sha256=bb80f96e95528bc7291b2314e460b53b9d36ed5ffacc6de39a04bf6e1d5ae3db
+FILE scripts/style_normalize.py | size=5630 | sha256=b244a6f8cf233de4fe1746d2d51c1b8ae2013298c81c44c40cbc22a2a434e0e4
+FILE scripts/watermark_add.py | size=5291 | sha256=2c98d02e3d61ec8f9815bdbef9c929b41215fdf00a0069a1c9221ef2be1f886e
+FILE scripts/watermark_audit_remove.py | size=4670 | sha256=d0d33309a8348e16bc28e39a64823be011687c866cddb80670b8016a63f5a66c
+FILE scripts/xlsx_to_docx_table.py | size=5664 | sha256=dc80fa6575f95bd44d76c68a137cc7d838b04db49954b9c34815aa63d43db6b0
+DIR  tasks/
+FILE tasks/accessibility_a11y.md | size=1964 | sha256=de0497cb7a985230f1242bd5431c83bbc4e991936ef0ce55b2586689c52ee116
+FILE tasks/captions_crossrefs.md | size=3803 | sha256=609915b650b0dffc0e464313c5af5d23d28ce7912405f7132ef1533f4467edf0
+FILE tasks/clean_tracked_changes.md | size=1669 | sha256=c6da6ee2286845978c3a42b37b6fcfeb0a81d47f73e849c9bb718290f7d13d39
+FILE tasks/comments_manage.md | size=2931 | sha256=0d7481ea7dc02d30b2c449570404663ff3843988c4296238e91a732707965014
+FILE tasks/compare_diff.md | size=1172 | sha256=7d4b790e225c85fbcdfb35f38a13bd00af7c4e46cad4cc8e4c1a38364ca1afdd
+FILE tasks/create_edit.md | size=1740 | sha256=f5e4712c6eebd0b8aa7cf94c65bb4e9e7a63b5ba4a8d96215c56209946e2397b
+FILE tasks/fields_update.md | size=2363 | sha256=7ebf8e25e9f32e7264489cb5e3a3f07e678cc6731552eeadd5bc270e9f00a7fb
+FILE tasks/fixtures_edge_cases.md | size=1707 | sha256=8f6876d3e21ae5fd7ceb698209bdedae510d608e1a43484ddaafcf862c907777
+FILE tasks/footnotes_endnotes.md | size=1850 | sha256=c81995c6a552102c01ad222a68e23b2367441bfb47b96d100889268df76b1109
+FILE tasks/forms_content_controls.md | size=2054 | sha256=061e0f4aee979d06712478031449928488d3c1d7d1f666a4d5740bf8f5c2a4d6
+FILE tasks/headings_numbering.md | size=1858 | sha256=2ab97eb4f50358e9839f7fa5a91632c2b7e673356a20104e588ef54c67b9ca0b
+FILE tasks/images_figures.md | size=1382 | sha256=508466caa1c026e0b452403f74e20b150d9e07ba993f2378d6e29e4d7d50f4e9
+FILE tasks/multi_doc_merge.md | size=1506 | sha256=3f515b84a9221ecc80ecf1794bf54c3415fbd60d3b14477d96b8ef1eaee5c0d1
+FILE tasks/navigation_internal_links.md | size=2090 | sha256=73bd1a3a9eff83f2c92b209e6e4643df7afe033f27559babf233547f073f6705
+FILE tasks/privacy_scrub_metadata.md | size=839 | sha256=eb2a53f792b2c0b2df2a8de3a8226afd359090f13d99e737fddbb4dd199c5f59
+FILE tasks/protection_restrict_editing.md | size=1196 | sha256=b009fddecd27766b7797b73352ec1e1c07ee256e06a804758a3dd380da1ff841
+FILE tasks/read_review.md | size=2526 | sha256=3345256289dfe6e4c77a59e26ba0ef9f781296a9633e5769a88090c1ac24ee83
+FILE tasks/redaction_anonymization.md | size=2364 | sha256=fbf82b9051e0a0859eb697be5cee7245f0fa3375edbb46a31e8a6f0db7b92dfc
+FILE tasks/sections_layout.md | size=2220 | sha256=02b82fe5e0bb797d6eaae85c4698ce5878b2ae80f99c95f1a4bf1312412d6df0
+FILE tasks/style_lint_normalize.md | size=2577 | sha256=6b7deee2a1d272ac3efc3001f0cb0a065cce84d2b68972e981cd26b846700369
+FILE tasks/tables_spreadsheets.md | size=1116 | sha256=83bc31c258d8d776bb5491da82d84d1e3c405e3c44e46b15d67cf837d590e650
+FILE tasks/templates_style_packs.md | size=1268 | sha256=f6fb8d8cf8970f9c07a7a81e085781ea3f37c2060ea146dea5efaedb6fcc03da
+FILE tasks/toc_workflow.md | size=1951 | sha256=611a0c53a2a9d282a1dbf719a42c5c0051843afda388b83b4289d0109f451d38
+FILE tasks/verify_render.md | size=2429 | sha256=101feb9bdd4906d38a4d3493b93d4afface2e1beb16a7607a498f63477cc7dbf
+FILE tasks/watermarks_background.md | size=1331 | sha256=be60c53ac12c10128cdcc3ff436e48fe73b9b79f90c16f584d133a9e69b8c6aa
+DIR  troubleshooting/
+FILE troubleshooting/libreoffice_headless.md | size=1625 | sha256=75fae2e3069b84d112e61a8d97d5776002492d083fe351a746571af1339b19d8
+FILE troubleshooting/run_splitting.md | size=821 | sha256=b593437135fc973fdf2ec4234befe8e115fd6077995428c983ad89f824a9883e

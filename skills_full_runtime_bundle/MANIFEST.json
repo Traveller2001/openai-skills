@@ -1,0 +1,71 @@
+{
+  "skills": [
+    {
+      "name": "docx",
+      "size_bytes": 327247,
+      "files": 69,
+      "contains_templates_or_assets": true,
+      "external_tools_mentioned_in_skill_md": [
+        "DOCX",
+        "LibreOffice",
+        "PDF",
+        "container",
+        "docx",
+        "pdf",
+        "python"
+      ]
+    },
+    {
+      "name": "pdfs",
+      "size_bytes": 204090,
+      "files": 47,
+      "contains_templates_or_assets": true,
+      "external_tools_mentioned_in_skill_md": [
+        "DOCX",
+        "PDF",
+        "docx",
+        "pdf",
+        "python"
+      ]
+    },
+    {
+      "name": "skill-creator",
+      "size_bytes": 55560,
+      "files": 8,
+      "contains_templates_or_assets": false,
+      "external_tools_mentioned_in_skill_md": [
+        "DOCX",
+        "PDF",
+        "Python",
+        "ZIP",
+        "docx",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "name": "slides",
+      "size_bytes": 128744613,
+      "files": 81,
+      "contains_templates_or_assets": true,
+      "external_tools_mentioned_in_skill_md": [
+        "Container",
+        "PptxGenJS",
+        "artifact_tool",
+        "python"
+      ]
+    },
+    {
+      "name": "spreadsheets",
+      "size_bytes": 196139,
+      "files": 27,
+      "contains_templates_or_assets": true,
+      "external_tools_mentioned_in_skill_md": [
+        "artifact_tool",
+        "container",
+        "openpyxl",
+        "python"
+      ]
+    }
+  ]
+}
